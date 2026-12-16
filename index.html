@@ -5,6 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>エンドラRTA Studio</title>
+
 <style>
 body {
   margin: 0;
@@ -12,21 +13,34 @@ body {
   background: #111827;
   color: white;
 }
+
 header {
-  background: #172554;
-  padding: 30px;
   text-align: center;
+  padding: 50px 20px;
+  background: #1f2937;
 }
+
+header h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+header p {
+  color: #d1d5db;
+}
+
 main {
   max-width: 900px;
-  margin: auto;
-  padding: 20px;
+  margin: 40px auto;
+  padding: 0 20px;
 }
+
 .menu {
   display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
-  gap: 15px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
 }
+
 .card {
   display: block;
   background: #1f2937;
@@ -36,10 +50,15 @@ main {
   color: white;
   text-decoration: none;
 }
+
+.card:hover {
+  background: #374151;
+}
 </style>
 </head>
+
 <body>
-<div class="card">エンドラRTA完全解説ガイド</div>
+
 <header>
 <h1>エンドラRTA Studio</h1>
 <p>エンドラRTAをもっと楽しく、もっと深く。</p>
@@ -47,10 +66,13 @@ main {
 
 <main>
 <h2>コンテンツ</h2>
-<div class="menu">
-<div class="card">エンドラRTA完全解説ガイド</div>
 
+<div class="menu">
+<a href="guide.html" class="card">
+エンドラRTA完全解説ガイド
+</a>
 </div>
+
 </main>
 
 </body>
