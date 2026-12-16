@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -12,35 +13,101 @@
       margin: 0;
       padding: 30px 20px;
     }
+
     main {
-      max-width: 800px;
+      max-width: 850px;
       margin: auto;
     }
+
     h1 {
       color: #8ee7a0;
+      font-size: 30px;
     }
-    .content {
+
+    .description {
+      color: #bbbbbb;
+      line-height: 1.8;
+    }
+
+    details {
       background: #252525;
-      padding: 20px;
       border-radius: 12px;
-      margin-top: 25px;
+      margin-top: 15px;
+      padding: 18px;
     }
+
+    summary {
+      cursor: pointer;
+      font-size: 19px;
+      font-weight: bold;
+      color: #8ee7a0;
+    }
+
+    .sub {
+      background: #303030;
+      margin-left: 15px;
+      padding: 15px;
+    }
+
+    .article {
+      padding: 10px 15px;
+      margin: 8px 0;
+      background: #3a3a3a;
+      border-radius: 8px;
+      color: #dddddd;
+    }
+
     a {
       color: #8ee7a0;
     }
   </style>
 </head>
+
 <body>
   <main>
     <h1>エンドラRTA完全解説ガイド</h1>
-    <p>エンドラRTAの知識や技術を詳しく解説するガイドです。</p>
 
-    <div class="content">
-      <h2>解説一覧</h2>
-      <p>これから各種テクニックや攻略方法を追加していきます。</p>
-    </div>
+    <p class="description">
+      エンドラRTAの知識や技術を詳しく解説するガイドです。
+    </p>
 
-    <p><a href="index.html">トップページに戻る</a></p>
+    <h2>解説一覧</h2>
+
+    <details>
+      <summary>現世</summary>
+      <details class="sub">
+        <summary>小項目を追加する場所</summary>
+        <div class="article">解説ページを追加する場所</div>
+      </details>
+    </details>
+
+    <details>
+      <summary>ネザー</summary>
+      <details class="sub">
+        <summary>小項目を追加する場所</summary>
+        <div class="article">解説ページを追加する場所</div>
+      </details>
+    </details>
+
+    <details>
+      <summary>エンド</summary>
+      <details class="sub">
+        <summary>小項目を追加する場所</summary>
+        <div class="article">解説ページを追加する場所</div>
+      </details>
+    </details>
+
+    <details>
+      <summary>小技・知識</summary>
+      <details class="sub">
+        <summary>小項目を追加する場所</summary>
+        <div class="article">解説ページを追加する場所</div>
+      </details>
+    </details>
+
+    <p style="margin-top:30px;">
+      <a href="index.html">トップページに戻る</a>
+    </p>
   </main>
 </body>
 </html>
